@@ -12,13 +12,13 @@
     justify-content: center;
     height: 200px;
     border-radius: 3px;
-    background: radial-gradient(circle, var(--vert-clair) 0%, var(--rouge-clair) 100%);
+    background-color: var(--vert-clair);
     font-size: 3.5rem;
 }
 
 /* la problematique */
 .problematique {
-    background: linear-gradient(135deg, var(--vert-fonce) 0%, var(--vert) 100%);
+    background-color: var(--vert-fonce);
     border-radius: var(--arrondi);
     padding: 40px;
     text-align: center;

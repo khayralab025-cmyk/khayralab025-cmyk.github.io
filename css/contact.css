@@ -19,14 +19,13 @@
     font-weight: 400;
     text-decoration: none;
     border: 2px solid transparent;
-    transition: border-color 0.2s, transform 0.2s;
+    transition: border-color 0.2s;
 }
 
 /* effet quand on passe la souris */
 a.contact:hover {
     border-color: var(--rouge);
     color: var(--texte);
-    transform: translateY(-4px);
 }
 
 .contact-icone {
@@ -67,7 +66,7 @@ a.contact:hover {
     gap: 24px;
     padding: 40px;
     border-radius: var(--arrondi);
-    background: linear-gradient(135deg, var(--vert-fonce) 0%, var(--vert) 60%, var(--rouge) 140%);
+    background-color: var(--vert-fonce);
     box-shadow: var(--ombre);
     color: var(--blanc);
 }

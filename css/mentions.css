@@ -10,12 +10,6 @@
     box-shadow: var(--ombre);
     padding: 28px 30px;
     margin-bottom: 22px;
-    border-left: 6px solid var(--vert);
-}
-
-/* une sur deux en rouge */
-.mention:nth-child(even) {
-    border-left-color: var(--rouge);
 }
 
 .mention h2 {

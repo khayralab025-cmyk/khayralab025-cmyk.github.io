@@ -86,7 +86,6 @@
     gap: 14px;
     padding: 18px 24px;
     background-color: var(--vert-clair);
-    border-left: 6px solid var(--vert);
 }
 
 .projet-entete h3 {
@@ -107,7 +106,6 @@
 /* bac pro en rouge */
 .projet.commerce .projet-entete {
     background-color: var(--rouge-clair);
-    border-left-color: var(--rouge);
 }
 
 .projet.commerce .projet-numero {
@@ -244,11 +242,6 @@
     border-radius: var(--arrondi);
     box-shadow: var(--ombre);
     padding: 20px;
-    border-top: 5px solid var(--vert);
-}
-
-.cdc-item:nth-child(even) {
-    border-top-color: var(--rouge);
 }
 
 .cdc-item h3 {

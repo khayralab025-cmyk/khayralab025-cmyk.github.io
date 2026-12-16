@@ -11,13 +11,6 @@
     border-radius: var(--arrondi);
     box-shadow: var(--ombre);
     padding: 22px;
-    border-bottom: 4px solid var(--vert);
-    transition: border-color 0.2s, transform 0.2s;
-}
-
-.domaine:hover {
-    border-bottom-color: var(--rouge);
-    transform: translateY(-3px);
 }
 
 .domaine h3 {

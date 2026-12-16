@@ -14,7 +14,7 @@
     bottom: 6px;
     width: 4px;
     border-radius: 3px;
-    background: linear-gradient(to bottom, var(--rouge), var(--vert));
+    background-color: var(--bordure);
 }
 
 .etape {
@@ -65,15 +65,10 @@
     color: var(--rouge);
 }
 
-.etape.actuelle .etape-carte {
-    border-left: 5px solid var(--rouge);
-}
-
 /* citation */
 .citation {
     background-color: var(--vert-clair);
-    border-left: 6px solid var(--vert);
-    border-radius: 0 var(--arrondi) var(--arrondi) 0;
+    border-radius: var(--arrondi);
     padding: 24px 28px;
     font-style: italic;
     font-size: 1.05rem;
@@ -109,11 +104,6 @@
     border-radius: var(--arrondi);
     box-shadow: var(--ombre);
     padding: 24px;
-    border-left: 6px solid var(--vert);
-}
-
-.experience.commerce {
-    border-left-color: var(--rouge);
 }
 
 .experience h4 {
