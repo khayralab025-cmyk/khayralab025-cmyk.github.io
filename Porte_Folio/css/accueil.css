@@ -1,0 +1,221 @@
+/* le haut de la page */
+.hero {
+    position: relative;
+    min-height: 88vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+
+    background-color: transparent;   /* on voit la photo derriere */
+    border-bottom: 6px solid var(--rouge);
+}
+
+.hero-video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* voile pour lire le texte */
+.hero-filtre {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(29, 74, 55, 0.55) 0%, rgba(29, 74, 55, 0.25) 55%, rgba(107, 21, 34, 0.75) 100%);
+}
+
+.hero-contenu {
+    position: relative; /* au dessus du voile */
+    max-width: 760px;
+    padding: 40px 20px;
+    text-align: center;
+    color: var(--blanc);
+}
+
+.hero h1 {
+    color: var(--blanc);
+    font-size: 4rem;
+    margin-bottom: 18px;
+}
+
+.hero-texte {
+    font-size: 1.2rem;
+    opacity: 0.92;
+    margin-bottom: 32px;
+}
+
+.hero-boutons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+/* bienvenue et chiffres */
+.bienvenue {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.chiffres {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.chiffre {
+    background-color: var(--vert-clair);
+    border-radius: var(--arrondi);
+    padding: 22px 18px;
+    text-align: center;
+}
+
+.chiffre strong {
+    display: block;
+    font-family: var(--police-titre);
+    font-size: 2rem;
+    color: var(--vert-fonce);
+}
+
+.chiffre span {
+    font-size: 0.9rem;
+    color: var(--gris);
+}
+
+.chiffre.rouge {
+    background-color: var(--rouge-clair);
+}
+
+.chiffre.rouge strong {
+    color: var(--rouge);
+}
+
+/* points forts */
+.points-forts {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.point {
+    background-color: var(--blanc);
+    border-radius: var(--arrondi);
+    box-shadow: var(--ombre);
+    padding: 24px;
+    border-top: 5px solid var(--rouge);
+    transition: transform 0.2s;
+}
+
+.point:hover {
+    transform: translateY(-4px);
+}
+
+/* bordure verte pour l'info */
+.point.technique {
+    border-top-color: var(--vert);
+}
+
+.point-icone {
+    display: block;
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.point p {
+    margin: 0;
+    color: var(--gris);
+}
+
+/* projet professionnel */
+.projet-pro {
+    background: linear-gradient(135deg, var(--rouge) 0%, var(--rouge-fonce) 100%);
+    color: var(--blanc);
+    border-radius: var(--arrondi);
+    padding: 40px;
+    box-shadow: var(--ombre);
+}
+
+.projet-pro h2 {
+    color: var(--blanc);
+}
+
+.projet-pro p {
+    font-size: 1.1rem;
+    margin: 0;
+}
+
+/* découvrir le site */
+.decouvrir {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 18px;
+}
+
+.lien-page {
+    display: block;
+    background-color: var(--blanc);
+    border-radius: var(--arrondi);
+    box-shadow: var(--ombre);
+    padding: 24px;
+    color: var(--texte);
+    font-weight: 400;
+    text-decoration: none;
+    border: 2px solid transparent;
+    transition: border-color 0.2s, transform 0.2s;
+}
+
+.lien-page:hover {
+    border-color: var(--vert);
+    color: var(--texte);
+    transform: translateY(-4px);
+}
+
+.lien-numero {
+    display: block;
+    font-family: var(--police-titre);
+    font-weight: 700;
+    font-size: 1.5rem;
+    color: var(--rouge);
+    margin-bottom: 6px;
+}
+
+.lien-page p {
+    margin: 0;
+    font-size: 0.95rem;
+    color: var(--gris);
+}
+
+/* responsive */
+@media (max-width: 900px) {
+    .bienvenue {
+        grid-template-columns: 1fr;
+    }
+    .points-forts {
+        grid-template-columns: 1fr 1fr;
+    }
+    .hero h1 {
+        font-size: 3rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .points-forts {
+        grid-template-columns: 1fr;
+    }
+    .hero {
+        min-height: 75vh;
+    }
+    .hero h1 {
+        font-size: 2.4rem;
+    }
+    .hero-texte {
+        font-size: 1.05rem;
+    }
+    .projet-pro {
+        padding: 26px;
+    }
+}

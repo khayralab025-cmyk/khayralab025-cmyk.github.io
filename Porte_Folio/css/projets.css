@@ -1,0 +1,388 @@
+/* sommaire */
+.sommaire {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 40px;
+}
+
+.sommaire a {
+    padding: 8px 18px;
+    border-radius: 3px;
+    background-color: var(--vert-clair);
+    color: var(--vert-fonce);
+    text-decoration: none;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.sommaire a:hover {
+    background-color: var(--vert);
+    color: var(--blanc);
+}
+
+.sommaire a.sommaire-rouge {
+    background-color: var(--rouge-clair);
+    color: var(--rouge-fonce);
+}
+
+.sommaire a.sommaire-rouge:hover {
+    background-color: var(--rouge);
+    color: var(--blanc);
+}
+
+/* pour que le menu cache pas le titre */
+.section,
+.partie {
+    scroll-margin-top: 90px;
+}
+
+/* grands titres de partie */
+.partie {
+    font-size: 2rem;
+    padding: 14px 24px;
+    margin-bottom: 30px;
+    border-radius: var(--arrondi);
+    background-color: var(--vert-fonce);
+    color: var(--blanc);
+}
+
+.partie.rouge {
+    background-color: var(--rouge);
+}
+
+/* introduction de chaque stage */
+.stage-intro {
+    margin-bottom: 26px;
+}
+
+.stage-intro h2 {
+    margin-bottom: 12px;
+}
+
+.stage-date {
+    display: inline-block;
+    padding: 4px 14px;
+    border-radius: 3px;
+    background-color: var(--rouge-clair);
+    color: var(--rouge-fonce);
+    font-weight: 700;
+    font-size: 0.88rem;
+    margin-bottom: 8px;
+}
+
+/* carte d'un projet */
+.projet {
+    background-color: var(--blanc);
+    border-radius: var(--arrondi);
+    box-shadow: var(--ombre);
+    overflow: hidden;
+    margin-bottom: 26px;
+}
+
+.projet-entete {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    padding: 18px 24px;
+    background-color: var(--vert-clair);
+    border-left: 6px solid var(--vert);
+}
+
+.projet-entete h3 {
+    margin: 0;
+}
+
+.projet-numero {
+    padding: 4px 14px;
+    border-radius: 3px;
+    background-color: var(--vert);
+    color: var(--blanc);
+    font-family: var(--police-titre);
+    font-weight: 600;
+    font-size: 0.85rem;
+    white-space: nowrap;
+}
+
+/* bac pro en rouge */
+.projet.commerce .projet-entete {
+    background-color: var(--rouge-clair);
+    border-left-color: var(--rouge);
+}
+
+.projet.commerce .projet-numero {
+    background-color: var(--rouge);
+}
+
+.projet.commerce .projet-entete h3 {
+    color: var(--rouge-fonce);
+}
+
+/* la fiche de chaque projet */
+.fiche {
+    display: grid;
+    grid-template-columns: 170px 1fr;
+}
+
+.fiche dt,
+.fiche dd {
+    padding: 14px 24px;
+    border-bottom: 1px solid var(--bordure);
+}
+
+.fiche dt {
+    font-family: var(--police-titre);
+    font-weight: 600;
+    color: var(--vert-fonce);
+    background-color: #fbfdfb;
+}
+
+.projet.commerce .fiche dt {
+    color: var(--rouge-fonce);
+    background-color: #fffafa;
+}
+
+/* pas de trait a la fin */
+.fiche dt:last-of-type,
+.fiche dd:last-of-type {
+    border-bottom: none;
+}
+
+.fiche ul {
+    padding-left: 20px;
+}
+
+.fiche li {
+    margin-bottom: 6px;
+}
+
+.fiche li:last-child {
+    margin-bottom: 0;
+}
+
+.fiche li::marker {
+    color: var(--rouge);
+}
+
+/* etapes MDT */
+.procedure {
+    list-style: none;
+    counter-reset: etape;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 0 !important;
+}
+
+.procedure li {
+    counter-increment: etape;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0 !important;
+    padding: 6px 14px 6px 6px;
+    border-radius: 3px;
+    background-color: var(--vert-clair);
+    font-size: 0.92rem;
+}
+
+.procedure li::before {
+    content: counter(etape);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 26px;
+    height: 26px;
+    border-radius: 3px;
+    background-color: var(--rouge);
+    color: var(--blanc);
+    font-weight: 700;
+    font-size: 0.85rem;
+}
+
+/* grilles PPE et Bac Pro */
+.ppe-grille,
+.commerce-grille {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+    align-items: start;
+}
+
+.commerce-grille {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+/* fiche plus petite dans les grilles */
+.ppe-grille .fiche,
+.commerce-grille .fiche {
+    grid-template-columns: 1fr;
+}
+
+.ppe-grille .fiche dt,
+.commerce-grille .fiche dt {
+    border-bottom: none;
+    padding-bottom: 0;
+    background-color: transparent;
+}
+
+.ppe-grille .fiche dd,
+.commerce-grille .fiche dd {
+    padding-top: 6px;
+}
+
+/* cahier des charges du portfolio */
+.cdc {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin-bottom: 30px;
+}
+
+.cdc-item {
+    background-color: var(--blanc);
+    border-radius: var(--arrondi);
+    box-shadow: var(--ombre);
+    padding: 20px;
+    border-top: 5px solid var(--vert);
+}
+
+.cdc-item:nth-child(even) {
+    border-top-color: var(--rouge);
+}
+
+.cdc-item h3 {
+    font-size: 1.05rem;
+}
+
+.cdc-item p {
+    margin: 0;
+    font-size: 0.93rem;
+    color: var(--gris);
+}
+
+/* diagramme de Gantt */
+.gantt-conteneur {
+    overflow-x: auto; /* defile sur telephone */
+    background-color: var(--blanc);
+    border-radius: var(--arrondi);
+    box-shadow: var(--ombre);
+    padding: 22px;
+}
+
+.gantt {
+    display: grid;
+    /* 1 colonne pour le nom + 6 pour les mois */
+    grid-template-columns: 170px repeat(6, 1fr);
+    row-gap: 12px;
+    min-width: 680px;
+    align-items: center;
+}
+
+.gantt-mois {
+    text-align: center;
+    font-family: var(--police-titre);
+    font-weight: 600;
+    color: var(--vert-fonce);
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--bordure);
+}
+
+.gantt-vide {
+    border-bottom: 2px solid var(--bordure);
+    align-self: stretch;
+}
+
+.gantt-tache {
+    grid-column: 1;
+    font-weight: 700;
+    font-size: 0.95rem;
+}
+
+.gantt-barre {
+    padding: 8px 12px;
+    border-radius: 3px;
+    color: var(--blanc);
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-align: center;
+    margin: 0 3px;
+}
+
+.gantt-barre.fait,
+.pastille.fait {
+    background-color: var(--vert);
+}
+
+.gantt-barre.en-cours,
+.pastille.en-cours {
+    background-color: var(--rouge);
+}
+
+.gantt-barre.a-venir {
+    background-color: transparent;
+    color: var(--rouge-fonce);
+    border: 2px dashed var(--rouge);
+}
+
+.pastille.a-venir {
+    border: 2px dashed var(--rouge);
+}
+
+.gantt-legende {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin: 14px 0;
+    font-size: 0.9rem;
+    color: var(--gris);
+}
+
+.gantt-legende span {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.pastille {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    border-radius: 3px;
+}
+
+/* responsive */
+@media (max-width: 900px) {
+    .commerce-grille {
+        grid-template-columns: 1fr 1fr;
+    }
+    .cdc {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 700px) {
+    /* sur telephone les titres vont au dessus */
+    .fiche {
+        grid-template-columns: 1fr;
+    }
+    .fiche dt {
+        border-bottom: none;
+        padding-bottom: 0;
+        background-color: transparent;
+    }
+    .fiche dd {
+        padding-top: 6px;
+    }
+    .ppe-grille,
+    .commerce-grille,
+    .cdc {
+        grid-template-columns: 1fr;
+    }
+    .partie {
+        font-size: 1.5rem;
+    }
+    .projet-entete {
+        padding: 16px 18px;
+    }
+}

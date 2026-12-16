@@ -1,0 +1,34 @@
+/* page pas trop large */
+.mentions {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.mention {
+    background-color: var(--blanc);
+    border-radius: var(--arrondi);
+    box-shadow: var(--ombre);
+    padding: 28px 30px;
+    margin-bottom: 22px;
+    border-left: 6px solid var(--vert);
+}
+
+/* une sur deux en rouge */
+.mention:nth-child(even) {
+    border-left-color: var(--rouge);
+}
+
+.mention h2 {
+    font-size: 1.35rem;
+    margin-bottom: 12px;
+}
+
+.mention p:last-child {
+    margin-bottom: 0;
+}
+
+@media (max-width: 600px) {
+    .mention {
+        padding: 22px 20px;
+    }
+}

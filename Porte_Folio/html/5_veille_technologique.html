@@ -1,0 +1,165 @@
+<!DOCTYPE html><!-- fait par Chiara Laurier -->
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <!-- pour les telephones -->
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Portfolio de Chiara Laurier, étudiante en BTS SIO option SISR au Campus Saint-Denis d'Annonay.">
+        <title>Veille technologique | Portfolio Chiara Laurier</title>
+        <link rel="icon" href="../img/icon.png" type="image/png">
+        <!-- les polices -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+        <!-- les css -->
+        <link rel="stylesheet" href="../css/commun.css">
+        <link rel="stylesheet" href="../css/veille.css">
+    </head>
+
+    <body id="debut">
+        <!-- le menu -->
+        <header class="entete">
+            <div class="entete-contenu">
+                <a class="logo" href="../index.html">
+                    Chiara <span>Laurier</span>
+                </a>
+                <!-- bouton menu pour telephone -->
+                <input type="checkbox" id="burger" class="burger-case">
+                <label for="burger" class="burger" title="Ouvrir le menu">☰</label>
+                <nav class="menu">
+                    <a href="../index.html">Accueil</a>
+                    <a href="2_parcours.html">Mon parcours</a>
+                    <a href="3_competences.html">Compétences</a>
+                    <a href="4_projets.html">Projets</a>
+                    <a href="5_veille_technologique.html" class="actif">Veille technologique</a>
+                    <a href="6_contact_cv.html">Contact et CV</a>
+                </nav>
+            </div>
+        </header>
+        <!-- bandeau de titre -->
+        <section class="bandeau">
+            <h1>Veille technologique</h1>
+            <p>Thème : la cybersécurité du cloud.</p>
+        </section>
+
+        <main>
+            <!-- le thème -->
+            <section class="section theme">
+                <div class="theme-texte">
+                    <h2>Thème : la cybersécurité du cloud</h2>
+                    <p>Pour ma veille technologique, j'ai choisi : la cybersécurité du cloud.</p>
+                    <p>Les organisations confient de plus en plus de données et de services à des solutions hébergées à distance. Pendant mon stage, j'ai moi-même mis en place un cloud privé avec Nextcloud sur un serveur Proxmox, relié à un NAS pour les sauvegardes, dans un réseau découpé en plusieurs LAN. Cette expérience m'a fait prendre conscience que stocker des données ne suffit pas : il faut aussi les protéger.</p>
+                </div>
+            </section>
+
+            <!-- la problématique -->
+            <section class="section">
+                <div class="problematique">
+                    <p class="problematique-question">Comment une organisation peut-elle protéger ses données et ses services lorsqu'elle les héberge dans le cloud ?</p>
+                </div>
+            </section>
+
+            <!-- notions clés -->
+            <section class="section">
+                <h2>Notions clés à suivre</h2>
+                <div class="notions">
+                    <div class="notion">
+                        <span class="notion-numero">01</span>
+                        <p><strong>Le modèle de responsabilité partagée</strong> : entre le fournisseur et le client.</p>
+                    </div>
+                    <div class="notion">
+                        <span class="notion-numero">02</span>
+                        <p><strong>La gestion des identités et des accès.</strong></p>
+                    </div>
+                    <div class="notion">
+                        <span class="notion-numero">03</span>
+                        <p><strong>Le chiffrement des données.</strong></p>
+                    </div>
+                    <div class="notion">
+                        <span class="notion-numero">04</span>
+                        <p><strong>Les erreurs de configuration</strong>, une cause fréquente d'exposition de données dans le cloud.</p>
+                    </div>
+                    <div class="notion">
+                        <span class="notion-numero">05</span>
+                        <p><strong>Les sauvegardes et la continuité d'activité.</strong></p>
+                    </div>
+                    <div class="notion">
+                        <span class="notion-numero">06</span>
+                        <p><strong>La conformité au RGPD et la localisation des données.</strong></p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- méthode de veille -->
+            <section class="section">
+                <h2>Ma méthode de veille</h2>
+                <div class="methode">
+                    <h3>Sources consultées</h3>
+                    <div class="sources">
+                        <span>Sites</span>
+                        <span>Journaux</span>
+                        <span>Vidéos</span>
+                        <span>Google Alerte</span>
+                    </div>
+                </div>
+            </section>
+            <!-- journal de veille -->
+            <section class="section">
+                <h2>Journal de veille</h2>
+                <p>Mes articles, du plus récent au plus ancien. Le badge indique le type d'information.</p>
+
+                <div class="tableau-conteneur">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Type</th>
+                                <th>Date</th>
+                                <th>Sujet</th>
+                                <th>Résumé</th>
+                                <th>Source</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><span class="type attaque">Cyberattaque</span></td>
+                                <td class="date">29 octobre 2026</td>
+                                <td class="sujet">Le rançongiciel C3RB3R s'attaque aux NAS Synology non mis à jour</td>
+                                <td>Des pirates chiffrent les fichiers de NAS Synology exposés sur Internet en exploitant des failles déjà corrigées mais jamais appliquées. Synology a confirmé les attaques et demande de mettre à jour DSM. Pour se protéger : mises à jour, pas d'accès direct depuis Internet (VPN), 2FA et sauvegardes hors ligne (règle 3-2-1).</td>
+                                <td><a href="https://www.clubic.com/actualite-637345-synology-des-pirates-prennent-vos-fichiers-en-otage-en-exploitant-des-failles-deja-corrigees.html" target="_blank">Clubic</a>, <a href="https://www.cachem.fr/alerte-synology-ransomware/" target="_blank">Cachem</a>, <a href="https://www.frandroid.com/produits-android/hardware/nas/3304829_attention-des-nas-synology-sont-touches-par-le-rancongiciel-c3rb3r-ce-quil-faut-verifier-sur-votre-nas" target="_blank">Frandroid</a></td>
+                            </tr>
+                            <tr>
+                                <td><span class="type attaque">Cyberattaque</span></td>
+                                <td class="date">7 octobre 2026</td>
+                                <td class="sujet">Ransomware sur le cloud japonais IDCF Cloud (IDC Frontier, SoftBank)</td>
+                                <td>Un ransomware a chiffré les systèmes de la plateforme cloud, paralysant 495 organisations (dont JR East et la JAXA). Le Japon a déclaré sa première urgence nationale dans le cyberespace le 9 octobre.</td>
+                                <td><a href="https://ayinedjimi-consultants.fr/news/idc-frontier-ransomware-japon-495-organisations-jr-east-urgence-nationale" target="_blank">Ayi Nedjimi Consultants</a></td>
+                            </tr>
+                            <tr>
+                                <td><span class="type attaque">Cyberattaque</span></td>
+                                <td class="date">3 septembre 2026</td>
+                                <td class="sujet">Cloud data breaches and stopping data exfiltration</td>
+                                <td>L'article parle de l'intrusion subie par CareCloud (éditeur de dossiers médicaux électroniques) dans l'un de ses environnements Amazon Web Services (AWS).</td>
+                                <td>Healthcare IT News</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="legende-types">
+                    <span><span class="type attaque">Cyberattaque</span> une attaque réelle</span>
+                    <span><span class="type tendance">Tendance</span> une évolution de fond</span>
+                    <span><span class="type innovation">Innovation</span> une nouvelle solution</span>
+                </div>
+            </section>
+
+        </main>
+        <!-- pied de page -->
+        <footer class="pied">
+            <div class="pied-boutons">
+                    <a href="#debut">↑ Haut de page</a>
+                    <a href="4_projets.html">← Page précédente</a>
+                    <a href="6_contact_cv.html">Page suivante →</a>
+            </div>
+            <p>© 2026 Chiara Laurier · BTS SIO SISR · Campus Saint-Denis, Annonay · <a href="7_mention_legal.html">Mentions légales</a></p>
+        </footer>
+    </body>
+</html>

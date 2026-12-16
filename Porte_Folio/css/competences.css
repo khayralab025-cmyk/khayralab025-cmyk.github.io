@@ -1,0 +1,127 @@
+/* domaines techniques */
+.domaines {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-top: 24px;
+}
+
+.domaine {
+    background-color: var(--blanc);
+    border-radius: var(--arrondi);
+    box-shadow: var(--ombre);
+    padding: 22px;
+    border-bottom: 4px solid var(--vert);
+    transition: border-color 0.2s, transform 0.2s;
+}
+
+.domaine:hover {
+    border-bottom-color: var(--rouge);
+    transform: translateY(-3px);
+}
+
+.domaine h3 {
+    font-size: 1.05rem;
+}
+
+.domaine p {
+    margin: 0;
+    font-size: 0.95rem;
+    color: var(--gris);
+}
+
+/* blocs C1 à C6 */
+.blocs-c {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.bloc-c {
+    background-color: var(--blanc);
+    border-radius: var(--arrondi);
+    box-shadow: var(--ombre);
+    overflow: hidden;
+}
+
+.bloc-c-titre {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 18px 22px;
+    background-color: var(--vert-fonce);
+}
+
+.bloc-c-titre h3 {
+    margin: 0;
+    color: var(--blanc);
+    font-size: 1.02rem;
+}
+
+.bloc-c-numero {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    border-radius: 3px;
+    background-color: var(--rouge);
+    color: var(--blanc);
+    font-family: var(--police-titre);
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+
+.bloc-c ul {
+    padding: 18px 22px 20px 42px;
+}
+
+.bloc-c li {
+    margin-bottom: 6px;
+}
+
+/* puces en rouge */
+.bloc-c li::marker {
+    color: var(--rouge);
+}
+
+/* compétences en commerce */
+.commerce {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 16px;
+    margin-top: 20px;
+}
+
+.commerce-item {
+    background-color: var(--rouge-clair);
+    border-radius: var(--arrondi);
+    padding: 20px;
+}
+
+.commerce-item h3 {
+    color: var(--rouge-fonce);
+    font-size: 1.05rem;
+    margin-bottom: 6px;
+}
+
+.commerce-item p {
+    margin: 0;
+    font-size: 0.95rem;
+}
+
+/* responsive */
+@media (max-width: 900px) {
+    .domaines {
+        grid-template-columns: 1fr 1fr;
+    }
+    .blocs-c {
+        grid-template-columns: 1fr;
+    }
+}
+@media (max-width: 600px) {
+    .domaines {
+        grid-template-columns: 1fr;
+    }
+}

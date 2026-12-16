@@ -1,0 +1,100 @@
+/* cartes de contact */
+.contacts {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.contact {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 6px;
+    background-color: var(--blanc);
+    border-radius: var(--arrondi);
+    box-shadow: var(--ombre);
+    padding: 30px 20px;
+    color: var(--texte);
+    font-weight: 400;
+    text-decoration: none;
+    border: 2px solid transparent;
+    transition: border-color 0.2s, transform 0.2s;
+}
+
+/* effet quand on passe la souris */
+a.contact:hover {
+    border-color: var(--rouge);
+    color: var(--texte);
+    transform: translateY(-4px);
+}
+
+.contact-icone {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 66px;
+    height: 66px;
+    border-radius: 3px;
+    background-color: var(--vert-clair);
+    font-size: 1.8rem;
+    margin-bottom: 8px;
+}
+
+.contact.linkedin .contact-icone {
+    background-color: var(--rouge-clair);
+}
+
+.contact-label {
+    font-family: var(--police-titre);
+    font-weight: 600;
+    color: var(--vert-fonce);
+    font-size: 1.1rem;
+}
+
+.contact-valeur {
+    color: var(--rouge);
+    font-weight: 700;
+    word-break: break-word;  /* le mail va a la ligne si besoin */
+}
+
+/* bloc CV */
+.cv {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 24px;
+    padding: 40px;
+    border-radius: var(--arrondi);
+    background: linear-gradient(135deg, var(--vert-fonce) 0%, var(--vert) 60%, var(--rouge) 140%);
+    box-shadow: var(--ombre);
+    color: var(--blanc);
+}
+
+.cv h2 {
+    color: var(--blanc);
+    margin-bottom: 8px;
+}
+
+.cv p {
+    margin: 0;
+    opacity: 0.9;
+}
+
+.bouton-cv {
+    font-size: 1.05rem;
+    padding: 14px 30px;
+}
+
+/* responsive */
+@media (max-width: 800px) {
+    .contacts {
+        grid-template-columns: 1fr;
+    }
+    .cv {
+        padding: 28px 22px;
+        text-align: center;
+        justify-content: center;
+    }
+}

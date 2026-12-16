@@ -1,0 +1,402 @@
+<!DOCTYPE html><!-- fait par Chiara Laurier -->
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <!-- pour les telephones -->
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Portfolio de Chiara Laurier, étudiante en BTS SIO option SISR au Campus Saint-Denis d'Annonay.">
+        <title>Projets | Portfolio Chiara Laurier</title>
+        <link rel="icon" href="../img/icon.png" type="image/png">
+        <!-- les polices -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+        <!-- les css -->
+        <link rel="stylesheet" href="../css/commun.css">
+        <link rel="stylesheet" href="../css/projets.css">
+    </head>
+
+    <body id="debut">
+        <!-- le menu -->
+        <header class="entete">
+            <div class="entete-contenu">
+                <a class="logo" href="../index.html">
+                    Chiara <span>Laurier</span>
+                </a>
+                <!-- bouton menu pour telephone -->
+                <input type="checkbox" id="burger" class="burger-case">
+                <label for="burger" class="burger" title="Ouvrir le menu">☰</label>
+                <nav class="menu">
+                    <a href="../index.html">Accueil</a>
+                    <a href="2_parcours.html">Mon parcours</a>
+                    <a href="3_competences.html">Compétences</a>
+                    <a href="4_projets.html" class="actif">Projets</a>
+                    <a href="5_veille_technologique.html">Veille technologique</a>
+                    <a href="6_contact_cv.html">Contact et CV</a>
+                </nav>
+            </div>
+        </header>
+        <!-- bandeau de titre -->
+        <section class="bandeau">
+            <h1>Projets</h1>
+            <p>Cette page présente mes projets en les distinguant : d'abord le BTS SIO (stages et PPE), puis mes expériences issues du Bac Pro Commerce.</p>
+        </section>
+
+        <main>
+            <!-- sommaire -->
+            <nav class="sommaire">
+                <a href="#stage-saint-denis">Stage Saint-Denis</a>
+                <a href="#stage-arbouze">Stage Arbouze Solution</a>
+                <a href="#ppe">Projets PPE</a>
+                <a href="#portfolio">Ce portfolio</a>
+                <a href="#bac-pro" class="sommaire-rouge">Bac Pro Commerce</a>
+            </nav>
+
+            <h2 class="partie">Partie BTS SIO</h2>
+
+            <!-- stage au lycée saint-denis -->
+            <section class="section" id="stage-saint-denis">
+                <div class="stage-intro">
+                    <p class="stage-date">Mai-juin 2026</p>
+                    <h2>Stage au lycée Saint-Denis</h2>
+                    <p>J'ai effectué mon stage dans le service informatique du lycée Saint-Denis, à Annonay. L'établissement dépend de l'OGEC Saint-Denis. Depuis un an, son informatique est gérée en interne par mon maître de stage, Vincent Millot, accompagné d'un alternant, Estebàn Olivero, après avoir été confiée à un prestataire externe. Une société prestataire, Acadir, intervient également. J'ai travaillé avec Vincent et Estebàn à la maintenance, à l'administration du réseau et à la gestion du parc informatique. J'ai ensuite été prolongée d'une semaine en CDD pour poursuivre le réagencement des salles dans le nouveau bâtiment des lycéens.</p>
+                </div>
+                <!-- Projet 1 -->
+                <article class="projet">
+                    <header class="projet-entete">
+                        <span class="projet-numero">Projet 1</span>
+                        <h3>Mise en place d'un serveur de virtualisation Proxmox</h3>
+                    </header>
+                    <dl class="fiche">
+                        <dt>Contexte</dt>
+                        <dd>Mettre en place une infrastructure de virtualisation au sein du service informatique du lycée, avec sauvegardes sur le NAS.</dd>
+                        <dt>Mission</dt>
+                        <dd>Installer Proxmox, le relier au NAS Synology, puis déployer plusieurs machines virtuelles : Nextcloud pour le stockage en réseau et Zabbix pour la supervision.</dd>
+                        <dt>Outils</dt>
+                        <dd>Proxmox VE, NAS Synology (NFS), Nextcloud, Zabbix, PuTTY.</dd>
+                        <dt>Réalisation</dt>
+                        <dd>
+                            <ul>
+                                <li>J'ai installé Proxmox sur un ordinateur dédié, puis je l'ai connecté au NAS pour sauvegarder les machines virtuelles en NFS.</li>
+                                <li>Le serveur a ensuite été installé, directement relié au NAS.</li>
+                                <li>J'ai déployé une machine virtuelle Nextcloud, configurée avec Apache.</li>
+                                <li>J'ai commencé la configuration d'une machine virtuelle Zabbix, sans pouvoir la terminer avant la fin du stage.</li>
+                                <li>Tout a été configuré en ligne de commande avec PuTTY.</li>
+                            </ul>
+                        </dd>
+                        <dt>Difficultés</dt>
+                        <dd>Changement de câble nécessaire pour accéder au bon LAN d'administration. Des conflits d'adresses IP ont causé des problèmes : mon maître de stage a un jour été redirigé vers le certificat SSL de mon Proxmox en voulant joindre un autre serveur, car les adresses étaient déjà utilisées. Nous avons résolu ces problèmes grâce à des commandes.</dd>
+                        <dt>Compétences</dt>
+                        <dd class="etiquettes"><span class="etiquette">C1</span><span class="etiquette">C2</span><span class="etiquette">C4</span><span class="etiquette">C5</span></dd>
+                    </dl>
+                </article>
+                <!-- Projet 2 -->
+                <article class="projet">
+                    <header class="projet-entete">
+                        <span class="projet-numero">Projet 2</span>
+                        <h3>Configuration d'un NAS Synology et d'une caméra de surveillance</h3>
+                    </header>
+                    <dl class="fiche">
+                        <dt>Contexte</dt>
+                        <dd>Découvrir les équipements réseau de stockage en mettant en service un NAS Synology DS212.</dd>
+                        <dt>Mission</dt>
+                        <dd>Configurer entièrement le NAS (disques, comptes, dossiers partagés), puis intégrer une caméra de surveillance avec enregistrement et détection de mouvement.</dd>
+                        <dt>Outils</dt>
+                        <dd>NAS Synology DS212, DSM, Synology Assistant, caméra IP du pôle supérieur, LAN d'administration et LAN de la caméra.</dd>
+                        <dt>Réalisation</dt>
+                        <dd>
+                            <ul>
+                                <li>Installation des disques, remplacés car ceux d'origine ne fonctionnaient pas.</li>
+                                <li>Deux réinitialisations du NAS, la première n'ayant pas abouti.</li>
+                                <li>Recherche de la documentation, installation de Synology Assistant et configuration de base.</li>
+                                <li>Création de groupes d'utilisateurs et de dossiers partagés.</li>
+                                <li>Intégration de la caméra, avec enregistrement des flux sur le NAS et détection de mouvement pour ne stocker que lors d'une activité.</li>
+                            </ul>
+                        </dd>
+                        <dt>Difficultés</dt>
+                        <dd>Disques défaillants, deux réinitialisations, choix du bon câble Ethernet car le réseau est segmenté en plusieurs LAN, problèmes d'autorisation sur la caméra et caméras qui ne se téléchargeaient pas correctement dans Synology.</dd>
+                        <dt>Bilan</dt>
+                        <dd>J'ai découvert la configuration d'un NAS en environnement professionnel et compris l'importance de la segmentation réseau.</dd>
+                        <dt>Compétences</dt>
+                        <dd class="etiquettes"><span class="etiquette">C1</span><span class="etiquette">C5</span></dd>
+                    </dl>
+                </article>
+                <!-- Projet 3 -->
+                <article class="projet">
+                    <header class="projet-entete">
+                        <span class="projet-numero">Projet 3</span>
+                        <h3>Déploiement de postes informatiques avec MDT</h3>
+                    </header>
+                    <dl class="fiche">
+                        <dt>Contexte</dt>
+                        <dd>Renouvellement du parc informatique du lycée, pour équiper le nouveau bâtiment des lycéens. Le serveur MDT avait été configuré avant mon arrivée par Estebàn.</dd>
+                        <dt>Mission</dt>
+                        <dd>Déployer les postes en utilisant Microsoft Deployment Toolkit.</dd>
+                        <dt>Outils</dt>
+                        <dd>MDT, PC fixes et portables, réseau local.</dd>
+                        <dt>Réalisation</dt>
+                        <dd>
+                            <ul>
+                                <li>J'ai déployé environ 24 PC fixes élèves, 8 PC portables enseignants et 32 PC fixes pour le nouveau bâtiment, soit près d'une centaine de postes.</li>
+                                <li>Dans le nouveau bâtiment, j'ai branché les postes, lancé le déploiement, puis tout remis en ordre.</li>
+                                <li>Après chaque déploiement, j'ai vérifié le bon fonctionnement et effectué les configurations complémentaires.</li>
+                            </ul>
+                        </dd>
+                        <dt>Procédure</dt>
+                        <dd>
+                            <!-- etapes MDT -->
+                            <ol class="procedure">
+                                <li>Démarrage réseau (BIOS/UEFI)</li>
+                                <li>Saisie des identifiants MDT</li>
+                                <li>Choix de la séquence de tâches</li>
+                                <li>Nom de la machine</li>
+                                <li>Sélection du profil (applications, pilotes)</li>
+                                <li>Validation</li>
+                                <li>Installation automatique</li>
+                            </ol>
+                        </dd>
+                        <dt>Bilan</dt>
+                        <dd>J'ai pris en main MDT et compris l'intérêt d'un déploiement automatisé : gain de temps et configurations uniformes.</dd>
+                        <dt>Compétences</dt>
+                        <dd class="etiquettes"><span class="etiquette">C1</span><span class="etiquette">C4</span><span class="etiquette">C5</span></dd>
+                    </dl>
+                </article>
+                <!-- Projet 4 -->
+                <article class="projet">
+                    <header class="projet-entete">
+                        <span class="projet-numero">Projet 4</span>
+                        <h3>Création de clés USB de diagnostic</h3>
+                    </header>
+                    <dl class="fiche">
+                        <dt>Contexte</dt>
+                        <dd>Le poste de la secrétaire d'accueil s'arrêtait et devait sans cesse être redémarré. Après diagnostic, un nouveau PC lui a été attribué. Mon maître de stage m'a confié la création de clés de diagnostic pour tester le matériel et apprendre les outils de dépannage.</dd>
+                        <dt>Outils</dt>
+                        <dd>MemTest (test de la RAM), Malekal (utilitaires de dépannage), MediCat (suite complète), Rufus, BIOS/UEFI.</dd>
+                        <dt>Réalisation</dt>
+                        <dd>
+                            <ul>
+                                <li>Création d'une clé MemTest, puis d'une clé Malekal, puis d'une clé MediCat qui regroupe les deux et de nombreux autres outils.</li>
+                                <li>Pour chaque clé, configuration du BIOS/UEFI pour démarrer dessus et vérification du fonctionnement.</li>
+                            </ul>
+                        </dd>
+                        <dt>Difficultés</dt>
+                        <dd>La clé MediCat ne se crée pas avec Rufus : j'ai dû suivre un tutoriel spécifique.</dd>
+                        <dt>Bilan</dt>
+                        <dd>J'ai découvert plusieurs outils de diagnostic et appris à les créer et les utiliser.</dd>
+                        <dt>Compétences</dt>
+                        <dd class="etiquettes"><span class="etiquette">C2</span></dd>
+                    </dl>
+                </article>
+                <!-- Projet 5 -->
+                <article class="projet">
+                    <header class="projet-entete">
+                        <span class="projet-numero">Projet 5</span>
+                        <h3>Montage et remise en état de PC</h3>
+                    </header>
+                    <dl class="fiche">
+                        <dt>Contexte</dt>
+                        <dd>Interventions matérielles.</dd>
+                        <dt>Réalisation</dt>
+                        <dd>
+                            <ul>
+                                <li>Sur un PC sous Windows 7 destiné à une salle de préparation, remplacement de l'alimentation défectueuse et d'autres composants.</li>
+                                <li>Sur le PC d'une enseignante, transfert de la carte mère dans un autre boîtier et reconnexion de tous les composants.</li>
+                                <li>Remplacement de la RAM d'un PC portable, puis observation d'un portable hors service pour comprendre son architecture interne (carte mère, processeur, ventilateur, batterie, connecteurs).</li>
+                                <li>Tests systématiques avant la restitution de chaque poste.</li>
+                            </ul>
+                        </dd>
+                        <dt>Difficultés</dt>
+                        <dd>Compatibilité des composants et vérification des branchements, notamment les connecteurs du panneau avant de la carte mère, dont les inscriptions sont parfois difficiles à lire. Un mauvais branchement peut empêcher le démarrage.</dd>
+                        <dt>Bilan</dt>
+                        <dd>J'ai appris à identifier un composant défectueux, à vérifier la compatibilité et à toujours tester après intervention.</dd>
+                        <dt>Compétences</dt>
+                        <dd class="etiquettes"><span class="etiquette">C1</span><span class="etiquette">C2</span></dd>
+                    </dl>
+                </article>
+                <!-- Projet 6 -->
+                <article class="projet">
+                    <header class="projet-entete">
+                        <span class="projet-numero">Projet 6</span>
+                        <h3>Transfert de données vers un nouveau SSD</h3>
+                    </header>
+                    <dl class="fiche">
+                        <dt>Contexte</dt>
+                        <dd>Le disque dur d'un poste ne fonctionnait plus correctement. Il fallait conserver les données de l'utilisateur et moderniser le poste.</dd>
+                        <dt>Réalisation</dt>
+                        <dd>En binôme avec Estebàn, nous avons cloné le contenu du disque défaillant vers un SSD avec un appareil de transfert dédié, puis installé le SSD dans le poste.</dd>
+                        <dt>Compétences</dt>
+                        <dd class="etiquettes"><span class="etiquette">C1</span><span class="etiquette">C2</span></dd>
+                    </dl>
+                </article>
+                <!-- Projet 7 -->
+                <article class="projet">
+                    <header class="projet-entete">
+                        <span class="projet-numero">Projet 7</span>
+                        <h3>Préparation des PC pour les épreuves du baccalauréat</h3>
+                    </header>
+                    <dl class="fiche">
+                        <dt>Contexte</dt>
+                        <dd>Préparer les postes destinés aux élèves de première et de terminale pour les épreuves du bac : 21 PC portables, dont 5 appartenant aux élèves.</dd>
+                        <dt>Outils</dt>
+                        <dd>Windows 11, gestionnaire de périphériques, comptes utilisateurs Windows.</dd>
+                        <dt>Réalisation</dt>
+                        <dd>
+                            <ul>
+                                <li>PC de l'établissement : vérification du fonctionnement et application du fond d'écran officiel de l'examen.</li>
+                                <li>PC personnels : création d'une session dédiée pour séparer l'environnement personnel de l'environnement d'évaluation, mot de passe sur le compte administrateur, puis désactivation du Wi-Fi, du Bluetooth et de l'Ethernet dans le gestionnaire de périphériques.</li>
+                                <li>Appels téléphoniques aux parents pour récupérer les PC.</li>
+                            </ul>
+                        </dd>
+                        <dt>Bilan</dt>
+                        <dd>J'ai renforcé mes compétences en gestion de comptes Windows et en configuration sécurisée de postes, et appris à communiquer avec des utilisateurs non techniciens.</dd>
+                        <dt>Compétences</dt>
+                        <dd class="etiquettes"><span class="etiquette">C2</span><span class="etiquette">C5</span></dd>
+                    </dl>
+                </article>
+                <!-- Projet 8 -->
+                <article class="projet">
+                    <header class="projet-entete">
+                        <span class="projet-numero">Projet 8</span>
+                        <h3>Réagencement des salles informatiques</h3>
+                    </header>
+                    <dl class="fiche">
+                        <dt>Contexte</dt>
+                        <dd>Le premier étage du pôle supérieur comptait 4 salles informatiques à rénover. Une semaine supplémentaire a ensuite permis de continuer dans le nouveau bâtiment des lycéens.</dd>
+                        <dt>Réalisation</dt>
+                        <dd>
+                            <ul>
+                                <li>Déplacement des PC et des écrans entre les salles pour obtenir des configurations identiques.</li>
+                                <li>Câble management pour organiser proprement les câbles.</li>
+                                <li>Déploiement des nouveaux postes avec MDT.</li>
+                                <li>Dans le nouveau bâtiment : câblage, installation et déploiement des postes de plusieurs salles.</li>
+                            </ul>
+                        </dd>
+                        <dt>Bilan</dt>
+                        <dd>Une mission avec beaucoup de répétition et de manutention. J'ai travaillé en autonomie par moments, ce dont je suis fière, et je suis satisfaite du résultat.</dd>
+                        <dt>Compétences</dt>
+                        <dd class="etiquettes"><span class="etiquette">C1</span><span class="etiquette">C4</span></dd>
+                    </dl>
+                </article>
+            </section>
+            <!-- projets en ppe -->
+            <section class="section" id="ppe">
+                <div class="stage-intro">
+                    <p class="stage-date">BTS SIO</p>
+                    <h2>Projets en PPE</h2>
+                    <p>Le PPE (Projet Personnalisé Encadré) sont des projets, au cours duquel ont mets en pratique nos compétences techniques sur un besoin concret.</p>
+                </div>
+
+                <div class="ppe-grille">
+                    <!-- ppe 1 -->
+                    <article class="projet">
+                        <header class="projet-entete">
+                            <span class="projet-numero">PPE 1</span>
+                            <h3>Réinstallations PCs</h3>
+                        </header>
+                        <dl class="fiche">
+                            <dt>Contexte</dt>
+                            <dd>Réinstallation de 10 PC, pour une association</dd>
+                            <dt>Difficultés et solutions</dt>
+                            <dd>Création d'une clé pour faire un déploiement de l'image, sans installer 10 fois toutes les applications demander.</dd>
+                        </dl>
+                    </article>
+
+                    <!-- ppe 2 -->
+                    <article class="projet">
+                        <header class="projet-entete">
+                            <span class="projet-numero">PPE 2</span>
+                            <h3>Server Proxmox</h3>
+                        </header>
+                        <dl class="fiche">
+                            <dt>Contexte</dt>
+                            <dd>En groupe avec des camarades nous devions mettre en place en server Proxmox avec un cluster et deux vm fonctionnelle.</dd>
+                            <dt>Objectifs</dt>
+                            <dd>
+                                <ul>
+                                    <li>Crée un cahier des charges, faire un planning</li>
+                                    <li>Câblage</li>
+                                    <li>Installation de server Proxmox avec une clé bootable</li>
+                                    <li>Création de deux vm</li>
+                                    <li>Mise en place du cluster</li>
+                                </ul>
+                            </dd>
+                            <dt>Compétences</dt>
+                            <dd class="etiquettes"><span class="etiquette">C1</span><span class="etiquette">C2</span><span class="etiquette">C4</span><span class="etiquette">C5</span></dd>
+                        </dl>
+                    </article>
+                </div>
+            </section>
+
+            <!-- le portfolio -->
+            <section class="section" id="portfolio">
+                <div class="stage-intro">
+                    <p class="stage-date">Septembre 2026 - février 2027</p>
+                    <h2>Ce portfolio</h2>
+                    <p>Ce site a été conçu comme un vrai projet, à partir d'un cahier des charges et d'un planning.</p>
+                </div>
+
+                <div class="cdc">
+                    <div class="cdc-item">
+                        <h3>Pages</h3>
+                        <p>Accueil, Mon parcours, Compétences, Projets, Veille technologique, Contact et CV, Mentions légales.</p>
+                    </div>
+                    <div class="cdc-item">
+                        <h3>Design</h3>
+                        <p>Un design aéré, 3 à 4 couleurs (ici le vert et le rouge), des liens bien mis en avant.</p>
+                    </div>
+                    <div class="cdc-item">
+                        <h3>Responsive</h3>
+                        <p>Le site s'adapte à l'ordinateur, à la tablette et au smartphone.</p>
+                    </div>
+                    <div class="cdc-item">
+                        <h3>Technologies</h3>
+                        <p>HTML et CSS, avec un fichier CSS commun et un fichier CSS par page.</p>
+                    </div>
+                </div>
+
+                <!-- le gantt -->
+                <div class="gantt-conteneur">
+                    <div class="gantt">
+                        <div class="gantt-vide"></div>
+                        <div class="gantt-mois">Sept.</div>
+                        <div class="gantt-mois">Oct.</div>
+                        <div class="gantt-mois">Nov.</div>
+                        <div class="gantt-mois">Déc.</div>
+                        <div class="gantt-mois">Janv.</div>
+                        <div class="gantt-mois">Févr.</div>
+
+                        <div class="gantt-tache">Cahier des charges</div>
+                        <div class="gantt-barre fait" style="grid-column: 2 / 3;">Rendu le 22/09</div>
+
+                        <div class="gantt-tache">Croquis</div>
+                        <div class="gantt-barre fait" style="grid-column: 3 / 4;">Octobre</div>
+
+                        <div class="gantt-tache">Création du site</div>
+                        <div class="gantt-barre en-cours" style="grid-column: 4 / 6;">1er rendu : vacances de Noël</div>
+
+                        <div class="gantt-tache">Finalisation</div>
+                        <div class="gantt-barre a-venir" style="grid-column: 6 / 8;">2e rendu : épreuve en février</div>
+                    </div>
+                </div>
+                <div class="gantt-legende">
+                    <span><i class="pastille fait"></i> Terminé</span>
+                    <span><i class="pastille en-cours"></i> En cours</span>
+                    <span><i class="pastille a-venir"></i> À venir</span>
+                </div>
+                <div class="etiquettes portfolio-c">
+                    <span class="etiquette">C3</span><span class="etiquette">C4</span>
+                </div>
+            </section>
+
+        </main>
+        <!-- pied de page -->
+        <footer class="pied">
+            <div class="pied-boutons">
+                    <a href="#debut">↑ Haut de page</a>
+                    <a href="3_competences.html">← Page précédente</a>
+                    <a href="5_veille_technologique.html">Page suivante →</a>
+            </div>
+            <p>© 2026 Chiara Laurier · BTS SIO SISR · Campus Saint-Denis, Annonay · <a href="7_mention_legal.html">Mentions légales</a></p>
+        </footer>
+    </body>
+</html>

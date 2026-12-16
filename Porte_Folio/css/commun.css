@@ -1,0 +1,419 @@
+/* les couleurs du site, on les change ici */
+:root {
+    --vert-fonce: #1d4a37;
+    --vert: #2f7a55;
+    --vert-clair: #e4f1e9;
+    --rouge: #8e1f2e;
+    --rouge-fonce: #6b1522;
+    --rouge-clair: #f3e2e5;
+    --creme: #fbf8f3;
+    --blanc: #ffffff;
+    --texte: #1f2421;
+    --gris: #5b625e;
+    --bordure: #e2ddd5;
+
+    --police-titre: "Poppins", Arial, sans-serif;
+    --police-texte: "Nunito Sans", Arial, sans-serif;
+
+    --arrondi: 4px;
+    --ombre: 0 4px 18px rgba(29, 74, 55, 0.10);
+    --largeur-max: 1100px;
+}
+
+/* remise a zero */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth; /* pour descendre doucement */
+}
+
+body {
+    font-family: var(--police-texte);
+    font-size: 17px;
+    line-height: 1.65;
+    color: var(--texte);
+    background-color: #1a1214; /* si l'image marche pas */
+}
+
+/* la photo sur toutes les pages
+   before = la photo, after = le voile sombre */
+body::before,
+body::after {
+    content: "";
+    position: fixed;
+    inset: -30px; /* pour cacher les bords flous */
+    z-index: -2;
+}
+
+body::before {
+    background: url("../img/fond.jpg") center / cover no-repeat;
+    filter: blur(9px);
+}
+
+body::after {
+    z-index: -1;
+    background-color: rgba(18, 10, 12, 0.45);
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    color: var(--rouge);
+    font-weight: 600;
+}
+
+a:hover {
+    color: var(--rouge-fonce);
+}
+
+h1, h2, h3 {
+    font-family: var(--police-titre);
+    line-height: 1.25;
+    color: var(--vert-fonce);
+}
+
+h2 {
+    font-size: 1.7rem;
+    margin-bottom: 18px;
+}
+
+h3 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+p {
+    margin-bottom: 14px;
+}
+
+/* en-tête et menu de navigation */
+.entete {
+    position: sticky; /* menu toujours en haut */
+    top: 0;
+    z-index: 100;
+    background-color: var(--vert-fonce);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+}
+
+.entete-contenu {
+    max-width: var(--largeur-max);
+    margin: 0 auto;
+    padding: 12px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.logo {
+    display: block;
+    align-items: center;
+    gap: 10px;
+    font-family: var(--police-titre);
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--blanc);
+    text-decoration: none;
+}
+
+.logo img {
+    width: 34px;
+    height: 34px;
+    border-radius: 3px;
+    background-color: var(--blanc);
+}
+
+.logo span {
+    color: var(--blanc);
+    text-transform: uppercase;/* laurier en blanc et en majuscule */
+}
+
+.logo:hover {
+    color: var(--blanc);
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+}
+
+.menu a {
+    display: block;
+    padding: 8px 14px;
+    border-radius: 3px;
+    color: var(--blanc);
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: background-color 0.2s;
+}
+
+.menu a:hover {
+    background-color: var(--vert);
+    color: var(--blanc);
+}
+
+/* la page ou on est en rouge */
+.menu a.actif {
+    background-color: var(--rouge);
+}
+
+/* bouton menu pour le telephone */
+.burger-case {
+    display: none;
+}
+
+.burger {
+    display: none;
+    cursor: pointer;
+    font-size: 1.8rem;
+    color: var(--blanc);
+    user-select: none;
+}
+
+/* bandeau de titre en haut de chaque page */
+.bandeau {
+    /* transparent pour voir la photo */
+    background-color: rgba(29, 74, 55, 0.35);
+    color: var(--blanc);
+    padding: 60px 20px 70px;
+    text-align: center;
+    border-bottom: 6px solid var(--rouge);
+}
+
+.bandeau h1 {
+    color: var(--blanc);
+    font-size: 2.6rem;
+    margin-bottom: 10px;
+}
+
+.bandeau p {
+    max-width: 680px;
+    margin: 0 auto;
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+/* contenu principal */
+/* fond clair pour bien lire le texte */
+main {
+    max-width: var(--largeur-max);
+    margin: 40px auto;
+    padding: 50px 40px;
+    background-color: rgba(251, 248, 243, 0.95);
+    border-radius: var(--arrondi);
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.35);
+}
+
+.section {
+    margin-bottom: 60px;
+}
+
+/* trait rouge sous les titres */
+.section > h2::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 4px;
+    margin-top: 8px;
+    border-radius: 3px;
+    background-color: var(--rouge);
+}
+
+.carte {
+    background-color: var(--blanc);
+    border-radius: var(--arrondi);
+    box-shadow: var(--ombre);
+    padding: 26px;
+}
+
+/* boutons */
+.bouton {
+    display: inline-block;
+    padding: 12px 26px;
+    border-radius: 3px;
+    background-color: var(--rouge);
+    color: var(--blanc);
+    font-family: var(--police-titre);
+    font-weight: 600;
+    text-decoration: none;
+    border: 2px solid var(--rouge);
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+.bouton:hover {
+    background-color: var(--rouge-fonce);
+    border-color: var(--rouge-fonce);
+    color: var(--blanc);
+    transform: translateY(-2px);
+}
+
+.bouton-vert {
+    background-color: var(--vert);
+    border-color: var(--vert);
+}
+
+.bouton-vert:hover {
+    background-color: var(--vert-fonce);
+    border-color: var(--vert-fonce);
+}
+
+.bouton-contour {
+    background-color: transparent;
+    color: var(--blanc);
+    border-color: var(--blanc);
+}
+
+.bouton-contour:hover {
+    background-color: var(--blanc);
+    border-color: var(--blanc);
+    color: var(--vert-fonce);
+}
+
+/* tableaux */
+.tableau-conteneur {
+    overflow-x: auto;          /* le tableau defile sur petit ecran */
+    border-radius: var(--arrondi);
+    box-shadow: var(--ombre);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--blanc);
+}
+
+th {
+    background-color: var(--vert-fonce);
+    color: var(--blanc);
+    font-family: var(--police-titre);
+    font-weight: 600;
+    text-align: left;
+    padding: 14px 16px;
+}
+
+td {
+    padding: 14px 16px;
+    border-bottom: 1px solid var(--bordure);
+    vertical-align: top;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f6faf7;
+}
+
+tbody tr:hover {
+    background-color: var(--vert-clair);
+}
+
+/* etiquettes C1, C2... */
+.etiquettes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.etiquette {
+    display: inline-block;
+    padding: 3px 12px;
+    border-radius: 3px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    background-color: var(--rouge-clair);
+    color: var(--rouge-fonce);
+}
+
+.etiquette.verte {
+    background-color: var(--vert-clair);
+    color: var(--vert-fonce);
+}
+
+/* pied de page */
+.pied {
+    background-color: var(--vert-fonce);
+    color: #d6e6dc;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.pied-boutons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.pied-boutons a {
+    padding: 8px 20px;
+    border-radius: 3px;
+    border: 2px solid #d6e6dc;
+    color: var(--blanc);
+    text-decoration: none;
+    font-size: 0.95rem;
+}
+
+.pied-boutons a:hover {
+    background-color: var(--rouge);
+    border-color: var(--rouge);
+    color: var(--blanc);
+}
+
+.pied p {
+    font-size: 0.9rem;
+    margin: 0;
+}
+
+.pied p a {
+    color: #e7a1ab;
+}
+
+/* responsive */
+@media (max-width: 900px) {
+    .burger {
+        display: block;
+    }
+    /* le menu s'ouvre quand on clique */
+    .menu {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        padding-top: 12px;
+    }
+    .burger-case:checked ~ .menu {
+        display: flex;
+    }
+    .bandeau h1 {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 600px) {
+    body {
+        font-size: 16px;
+    }
+    main {
+        margin: 20px 10px;
+        padding: 30px 16px;
+    }
+    .bandeau {
+        padding: 44px 16px 50px;
+    }
+    .bandeau h1 {
+        font-size: 1.7rem;
+    }
+    h2 {
+        font-size: 1.4rem;
+    }
+    .carte {
+        padding: 20px;
+    }
+}
