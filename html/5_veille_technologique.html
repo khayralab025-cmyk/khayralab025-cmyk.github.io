@@ -7,10 +7,6 @@
         <meta name="description" content="Portfolio de Chiara Laurier, étudiante en BTS SIO option SISR au Campus Saint-Denis d'Annonay.">
         <title>Veille technologique | Portfolio Chiara Laurier</title>
         <link rel="icon" href="../img/icon.png" type="image/png">
-        <!-- les polices -->
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
         <!-- les css -->
         <link rel="stylesheet" href="../css/commun.css">
         <link rel="stylesheet" href="../css/veille.css">
@@ -57,6 +53,13 @@
                 <div class="problematique">
                     <p class="problematique-question">Comment une organisation peut-elle protéger ses données et ses services lorsqu'elle les héberge dans le cloud ?</p>
                 </div>
+            </section>
+
+            <!-- etat de l'art -->
+            <section class="section">
+                <h2>État de l'art au début de ma veille</h2>
+                <p>Le cloud consiste à utiliser à distance, par internet, des serveurs, du stockage ou des logiciels. On distingue l'IaaS (infrastructure), le PaaS (plateforme pour développer) et le SaaS (logiciel en ligne).</p>
+                <p>La sécurité y est partagée : le fournisseur protège son infrastructure, et le client reste responsable de ses comptes, de ses données et de ses réglages. Les risques les plus courants sont le vol d'identifiants, les erreurs de configuration, les failles non corrigées et les rançongiciels.</p>
             </section>
 
             <!-- notions clés -->
@@ -122,6 +125,13 @@
                         <tbody>
                             <tr>
                                 <td><span class="type attaque">Cyberattaque</span></td>
+                                <td class="date">22 décembre 2026</td>
+                                <td class="sujet">Dicker Data : des comptes cloud Microsoft de partenaires piratés</td>
+                                <td>Les 19 et 20 décembre, des pirates ont utilisé des identifiants volés pour entrer dans l'outil avec lequel ce distributeur australien administre les services Microsoft de ses partenaires (62 environnements visés, chez 53 partenaires). Ils ont contourné la double authentification avec des codes d'accès temporaires, créé des comptes administrateurs et réinitialisé des mots de passe. Pas de vol de données constaté à ce stade. Les leçons : surveiller les connexions, contrôler les comptes administrateurs et limiter les accès délégués.</td>
+                                <td><a href="https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/" target="_blank">BleepingComputer</a></td>
+                            </tr>
+                            <tr>
+                                <td><span class="type attaque">Cyberattaque</span></td>
                                 <td class="date">29 octobre 2026</td>
                                 <td class="sujet">Le rançongiciel C3RB3R s'attaque aux NAS Synology non mis à jour</td>
                                 <td>Des pirates chiffrent les fichiers de NAS Synology exposés sur Internet en exploitant des failles déjà corrigées mais jamais appliquées. Synology a confirmé les attaques et demande de mettre à jour DSM. Pour se protéger : mises à jour, pas d'accès direct depuis Internet (VPN), 2FA et sauvegardes hors ligne (règle 3-2-1).</td>
@@ -136,10 +146,17 @@
                             </tr>
                             <tr>
                                 <td><span class="type attaque">Cyberattaque</span></td>
+                                <td class="date">30 septembre 2026</td>
+                                <td class="sujet">Vol de données au Pentagone : environ 3 millions de personnes liées à l'armée américaine touchées</td>
+                                <td>Des pirates ont exploité une faille dans un serveur de partage de fichiers du DMDC (l'agence du Pentagone qui gère les dossiers du personnel militaire). L'intrusion a duré environ 9 mois (octobre 2025 – juillet 2026) sans être détectée, et les fichiers volés n'étaient pas chiffrés : numéros de sécurité sociale, noms, dates de naissance, coordonnées, spécialité militaire. Risques : espionnage, phishing ciblé et usurpation d'identité. Les leçons : appliquer les mises à jour, chiffrer les données au repos et superviser les accès (logs, SIEM).</td>
+                                <td><a href="https://federalnewsnetwork.com/defense-main/2026/09/more-than-3-million-people-affected-by-military-data-breach/" target="_blank">Federal News Network</a>, <a href="https://bleepingcomputer.com/news/security/hackers-breach-pentagon-human-resources-management-system-steal-data-of-nearly-3-million-people" target="_blank">BleepingComputer</a>, <a href="https://www.nextgov.com/cybersecurity/2026/10/pentagon-personnel-breach-undetected-months-renews-cyber-standard-scrutiny/416414/" target="_blank">Nextgov</a></td>
+                            </tr>
+                            <tr>
+                                <td><span class="type attaque">Cyberattaque</span></td>
                                 <td class="date">3 septembre 2026</td>
                                 <td class="sujet">Cloud data breaches and stopping data exfiltration</td>
                                 <td>L'article parle de l'intrusion subie par CareCloud (éditeur de dossiers médicaux électroniques) dans l'un de ses environnements Amazon Web Services (AWS).</td>
-                                <td>Healthcare IT News</td>
+                                <td><a href="https://www.healthcareitnews.com/news/cloud-data-breaches-and-stopping-data-exfiltration" target="_blank">Healthcare IT News</a></td>
                             </tr>
                         </tbody>
                     </table>
