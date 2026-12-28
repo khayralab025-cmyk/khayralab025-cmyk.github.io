@@ -46,7 +46,7 @@
 .etape-carte {
     background-color: var(--blanc);
     border-radius: var(--arrondi);
-    box-shadow: var(--ombre);
+    border: 1px solid var(--bordure);
     padding: 20px 24px;
 }
 
@@ -68,7 +68,7 @@
 /* citation */
 .citation {
     background-color: var(--vert-clair);
-    border-radius: var(--arrondi);
+    border-radius: 0 var(--arrondi) var(--arrondi) 0;
     padding: 24px 28px;
     font-style: italic;
     font-size: 1.05rem;
@@ -102,7 +102,7 @@
 .experience {
     background-color: var(--blanc);
     border-radius: var(--arrondi);
-    box-shadow: var(--ombre);
+    border: 1px solid var(--bordure);
     padding: 24px;
 }
 
@@ -141,7 +141,7 @@
     min-width: 140px;
     background-color: var(--blanc);
     border-radius: var(--arrondi);
-    box-shadow: var(--ombre);
+    border: 1px solid var(--bordure);
     padding: 22px;
     text-align: center;
 }

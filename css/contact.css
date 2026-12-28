@@ -13,13 +13,13 @@
     gap: 6px;
     background-color: var(--blanc);
     border-radius: var(--arrondi);
-    box-shadow: var(--ombre);
+    border: 1px solid var(--bordure);
     padding: 30px 20px;
     color: var(--texte);
     font-weight: 400;
     text-decoration: none;
-    border: 2px solid transparent;
-    transition: border-color 0.2s;
+    border: 1px solid var(--bordure);
+    transition: border-color 0.2s, transform 0.2s;
 }
 
 /* effet quand on passe la souris */
@@ -67,7 +67,7 @@ a.contact:hover {
     padding: 40px;
     border-radius: var(--arrondi);
     background-color: var(--vert-fonce);
-    box-shadow: var(--ombre);
+    border: 1px solid var(--bordure);
     color: var(--blanc);
 }
 

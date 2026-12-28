@@ -9,8 +9,9 @@
 .domaine {
     background-color: var(--blanc);
     border-radius: var(--arrondi);
-    box-shadow: var(--ombre);
+    border: 1px solid var(--bordure);
     padding: 22px;
+    transition: border-color 0.2s, transform 0.2s;
 }
 
 .domaine h3 {
@@ -33,7 +34,7 @@
 .bloc-c {
     background-color: var(--blanc);
     border-radius: var(--arrondi);
-    box-shadow: var(--ombre);
+    border: 1px solid var(--bordure);
     overflow: hidden;
 }
 
@@ -72,6 +73,12 @@
 
 .bloc-c li {
     margin-bottom: 6px;
+}
+
+.bloc-c-def {
+    margin: 0;
+    padding: 16px 22px 0;
+    color: var(--gris);
 }
 
 /* puces en rouge */

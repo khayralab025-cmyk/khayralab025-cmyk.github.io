@@ -1,7 +1,7 @@
 /* le haut de la page */
 .hero {
     position: relative;
-    min-height: 88vh;
+    min-height: 80vh;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -22,7 +22,7 @@
 .hero-filtre {
     position: absolute;
     inset: 0;
-    background-color: rgba(18, 10, 12, 0.45);
+    background-color: rgba(15, 28, 22, 0.22);
 }
 
 .hero-contenu {
@@ -31,6 +31,12 @@
     padding: 40px 20px;
     text-align: center;
     color: var(--blanc);
+}
+
+.hero-logo {
+    width: 140px;
+    margin: 0 auto 22px;
+    border: 1px solid rgba(255, 255, 255, 0.35);
 }
 
 .hero h1 {
@@ -67,26 +73,20 @@
 }
 
 .chiffre {
-    background-color: var(--vert-clair);
-    border-radius: var(--arrondi);
-    padding: 22px 18px;
-    text-align: center;
+    border-top: 1px solid var(--bordure);
+    padding: 14px 0;
 }
 
 .chiffre strong {
     display: block;
     font-family: var(--police-titre);
-    font-size: 2rem;
+    font-size: 1.8rem;
     color: var(--vert-fonce);
 }
 
 .chiffre span {
     font-size: 0.9rem;
     color: var(--gris);
-}
-
-.chiffre.rouge {
-    background-color: var(--rouge-clair);
 }
 
 .chiffre.rouge strong {
@@ -103,8 +103,9 @@
 .point {
     background-color: var(--blanc);
     border-radius: var(--arrondi);
-    box-shadow: var(--ombre);
+    border: 1px solid var(--bordure);
     padding: 24px;
+    transition: transform 0.2s;
 }
 
 .point-icone {
@@ -118,21 +119,7 @@
     color: var(--gris);
 }
 
-/* projet professionnel */
-.projet-pro {
-    background-color: var(--rouge);
-    color: var(--blanc);
-    border-radius: var(--arrondi);
-    padding: 40px;
-    box-shadow: var(--ombre);
-}
-
-.projet-pro h2 {
-    color: var(--blanc);
-}
-
 .projet-pro p {
-    font-size: 1.1rem;
     margin: 0;
 }
 
@@ -147,13 +134,13 @@
     display: block;
     background-color: var(--blanc);
     border-radius: var(--arrondi);
-    box-shadow: var(--ombre);
+    border: 1px solid var(--bordure);
     padding: 24px;
     color: var(--texte);
     font-weight: 400;
     text-decoration: none;
     border: 2px solid transparent;
-    transition: border-color 0.2s;
+    transition: border-color 0.2s, transform 0.2s;
 }
 
 .lien-page:hover {
@@ -184,7 +171,13 @@
     .points-forts {
         grid-template-columns: 1fr 1fr;
     }
-    .hero h1 {
+    .hero-logo {
+    width: 140px;
+    margin: 0 auto 22px;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+}
+
+.hero h1 {
         font-size: 3rem;
     }
 }
@@ -196,7 +189,13 @@
     .hero {
         min-height: 75vh;
     }
-    .hero h1 {
+    .hero-logo {
+    width: 140px;
+    margin: 0 auto 22px;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+}
+
+.hero h1 {
         font-size: 2.4rem;
     }
     .hero-texte {

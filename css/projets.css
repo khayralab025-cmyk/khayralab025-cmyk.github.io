@@ -74,7 +74,7 @@
 .projet {
     background-color: var(--blanc);
     border-radius: var(--arrondi);
-    box-shadow: var(--ombre);
+    border: 1px solid var(--bordure);
     overflow: hidden;
     margin-bottom: 26px;
 }
@@ -240,7 +240,7 @@
 .cdc-item {
     background-color: var(--blanc);
     border-radius: var(--arrondi);
-    box-shadow: var(--ombre);
+    border: 1px solid var(--bordure);
     padding: 20px;
 }
 
@@ -259,7 +259,7 @@
     overflow-x: auto; /* defile sur telephone */
     background-color: var(--blanc);
     border-radius: var(--arrondi);
-    box-shadow: var(--ombre);
+    border: 1px solid var(--bordure);
     padding: 22px;
 }
 

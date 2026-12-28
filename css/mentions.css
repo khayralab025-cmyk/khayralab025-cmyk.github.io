@@ -7,7 +7,7 @@
 .mention {
     background-color: var(--blanc);
     border-radius: var(--arrondi);
-    box-shadow: var(--ombre);
+    border: 1px solid var(--bordure);
     padding: 28px 30px;
     margin-bottom: 22px;
 }
